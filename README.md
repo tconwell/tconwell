@@ -1,6 +1,6 @@
 ### Tim Conwell
 
-Data engineering, applied AI and analytics, with 10+ years in the insurance industry.
+Data engineering, AI and analytics, with 10+ years in the insurance industry.
 
 ## [modelcall](https://github.com/tconwell/modelcall)
 
