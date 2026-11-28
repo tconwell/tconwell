@@ -1,6 +1,6 @@
 ### Tim Conwell
 
-I build data tools for PostgreSQL.
+Data engineering, AI and analytics, with 10+ years in the insurance industry.
 
 ## [modelcall](https://github.com/tconwell/modelcall)
 
