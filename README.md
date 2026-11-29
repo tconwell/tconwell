@@ -25,6 +25,26 @@ modelcall check postgresql://localhost/shop --schema shop --model anthropic:clau
 
 [Read the README](https://github.com/tconwell/modelcall#readme) · [Tutorial](https://github.com/tconwell/modelcall/blob/main/docs/tutorial.md) · Apache-2.0
 
+## [Query Coder](https://github.com/tconwell/querycoder)
+
+**A drag-and-drop SQL query builder that your AI agent sets up for you.**
+
+Claude Code or Codex reads your schema from a read-only connection, your migrations or ORM models, or DDL you paste in, and writes a config of fields, filters and joins. You then build queries in a local UI and save the ones you want to rerun. Query Coder never connects to your database; it only writes SQL for you to review and run.
+
+> Generate a Query Coder config for our Postgres database (orders, customers and products) and launch the UI.
+
+- **Most SQL databases.** Schema queries for PostgreSQL, SQL Server, MySQL, SQLite, DuckDB, Snowflake, BigQuery and Oracle.
+- **Only the joins you need.** Each field knows its join, so a query brings in just the tables it uses and their dependencies.
+- **Repeatable queries.** Saved queries are plain JSON that rebuild the same SQL every time, from the UI or the CLI, and diff cleanly in pull requests.
+- **Nothing to install.** Node.js 20 or newer, no dependencies, no build step.
+
+```bash
+git clone https://github.com/tconwell/querycoder.git && cd querycoder
+claude   # or: codex
+```
+
+[Try the demo](https://tconwell.github.io/querycoder/) · [Read the README](https://github.com/tconwell/querycoder#readme) · Apache-2.0
+
 ### Earlier work
 
 R packages on CRAN, 2021 to 2023: [html5](https://github.com/tconwell/html5), [bsTools](https://github.com/tconwell/bsTools), [pgTools](https://github.com/tconwell/pgTools), [toolbox](https://github.com/tconwell/toolbox), [webdeveloper](https://github.com/tconwell/webdeveloper) and [sqlHelpers](https://github.com/tconwell/sqlHelpers). No longer maintained.
