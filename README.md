@@ -33,10 +33,10 @@ Claude Code or Codex reads your schema from a read-only connection, your migrati
 
 > Generate a Query Coder config for our Postgres database (orders, customers and products) and launch the UI.
 
-- **Most SQL databases.** Schema queries for PostgreSQL, SQL Server, MySQL, SQLite, DuckDB, Snowflake, BigQuery and Oracle.
+- **Any SQL dialect.** Your config holds your database's own SQL, and the agent has schema queries for PostgreSQL, SQL Server, MySQL, SQLite, DuckDB, Snowflake, BigQuery and Oracle.
 - **Only the joins you need.** Each field knows its join, so a query brings in just the tables it uses and their dependencies.
 - **Repeatable queries.** Saved queries are plain JSON that rebuild the same SQL every time, from the UI or the CLI, and diff cleanly in pull requests.
-- **Nothing to install.** Node.js 20 or newer, no dependencies, no build step.
+- **No dependencies.** It needs only Node.js 20 or newer: no npm packages and no build step. The demo runs in your browser.
 
 ```bash
 git clone https://github.com/tconwell/querycoder.git && cd querycoder
