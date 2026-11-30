@@ -47,4 +47,4 @@ claude   # or: codex
 
 ### Earlier work
 
-R packages on CRAN, 2021 to 2023: [html5](https://github.com/tconwell/html5), [bsTools](https://github.com/tconwell/bsTools), [pgTools](https://github.com/tconwell/pgTools), [toolbox](https://github.com/tconwell/toolbox), [webdeveloper](https://github.com/tconwell/webdeveloper) and [sqlHelpers](https://github.com/tconwell/sqlHelpers). No longer maintained.
+R packages on CRAN, 2021 to 2023: [html5](https://github.com/tconwell/html5), [bsTools](https://github.com/tconwell/bsTools), and [webdeveloper](https://github.com/tconwell/webdeveloper). No longer maintained.
