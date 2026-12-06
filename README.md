@@ -19,7 +19,7 @@ SELECT mod.classify(body, ARRAY['billing', 'bug', 'feature']) FROM support.ticke
 - **Costs you can see.** Estimates before a job runs, budgets, accuracy measured on your own examples, and a ledger of every call.
 
 ```bash
-pip install "git+https://github.com/tconwell/modelcall@v0.1.0"
+pip install modelcall
 modelcall check postgresql://localhost/shop --schema shop --model anthropic:claude-opus-5-5
 ```
 
